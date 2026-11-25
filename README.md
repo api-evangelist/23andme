@@ -80,21 +80,21 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [23Andme Domain Security](https://apis.io/security/23andme/23andme-domain-security/)
-- [23Andme Trust Center](https://apis.io/security/23andme/23andme-trust-center/)
-- [23Andme Vulnerability Disclosure](https://apis.io/security/23andme/23andme-vulnerability-disclosure/)
+- [23andMe Domain Security](https://apis.io/security/23andme/23andme-domain-security/)
+- [23andMe Trust Center](https://apis.io/security/23andme/23andme-trust-center/)
+- [23andMe Vulnerability Disclosure](https://apis.io/security/23andme/23andme-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [23Andme Plans Pricing](https://apis.io/plans/23andme/23andme-plans-pricing/)
+- [23andMe Plans Pricing](https://apis.io/plans/23andme/23andme-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [23Andme Rate Limits](https://apis.io/rate-limits/23andme/23andme-rate-limits/)
+- [23andMe Rate Limits](https://apis.io/rate-limits/23andme/23andme-rate-limits/)
 
 ## Where to find this API
 
@@ -112,18 +112,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 28.3** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 28.4** — thin · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 55.4 |
 | Contract quality | 0.0 |
 | Contract governance | 18.2 |
-| Operational transparency | 13.2 |
+| Operational transparency | 14.3 |
 | Developer ergonomics | 7.1 |
-| Access clarity | 78.9 |
+| Access clarity | 78.7 |
 
-**Agent readiness 2.5** — human-only
+**Agent readiness 3.1** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -146,6 +146,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
 
 **Regulatory alignment 23.4** — Health
 
